@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob:; worker-src 'self' blob:; media-src 'self' blob:"
+    />
+    <title>DancePet</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: transparent;
+        user-select: none;
+        -webkit-user-select: none;
+      }
+      #app {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        overflow: visible;
+      }
+      canvas {
+        display: block;
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+      }
+      #status {
+        position: absolute;
+        left: 8px;
+        bottom: 8px;
+        font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+        color: rgba(255, 255, 255, 0.55);
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6);
+        pointer-events: none;
+      }
+      #panel-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 900;
+        background: transparent;
+      }
+      #control-panel {
+        position: fixed;
+        z-index: 901;
+        min-width: 220px;
+        max-width: 280px;
+        padding: 12px 14px;
+        border-radius: 10px;
+        background: rgba(22, 22, 28, 0.92);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        color: rgba(255, 255, 255, 0.92);
+        font: 12px/1.4 system-ui, -apple-system, sans-serif;
+        pointer-events: auto;
+      }
+      #control-panel .panel-title {
+        font-weight: 600;
+        font-size: 13px;
+        margin-bottom: 10px;
+      }
+      #control-panel .panel-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 10px;
+      }
+      #control-panel .panel-label {
+        flex: 0 0 36px;
+        color: rgba(255, 255, 255, 0.65);
+      }
+      #control-panel .panel-value {
+        flex: 0 0 40px;
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+        color: rgba(255, 255, 255, 0.75);
+      }
+      #control-panel input[type='range'] {
+        flex: 1;
+        min-width: 0;
+        accent-color: #7c9cff;
+      }
+      #control-panel .panel-fieldset {
+        border: none;
+        margin: 0 0 10px;
+        padding: 0;
+      }
+      #control-panel .panel-fieldset legend {
+        color: rgba(255, 255, 255, 0.65);
+        font-size: 11px;
+        margin-bottom: 6px;
+      }
+      #control-panel .panel-modes {
+        display: flex;
+        gap: 6px;
+      }
+      #control-panel .panel-mode {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 5px 6px;
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.06);
+        cursor: pointer;
+        font-size: 11px;
+      }
+      #control-panel .panel-mode:has(input:checked) {
+        background: rgba(124, 156, 255, 0.25);
+        color: #c8d4ff;
+      }
+      #control-panel .panel-hint {
+        margin: 6px 0 0;
+        font-size: 10px;
+        line-height: 1.45;
+        color: rgba(255, 255, 255, 0.5);
+      }
+      #control-panel select {
+        flex: 1;
+        min-width: 0;
+        padding: 4px 6px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        background: rgba(0, 0, 0, 0.35);
+        color: inherit;
+        font: inherit;
+      }
+      #control-panel .panel-actions {
+        display: flex;
+        gap: 6px;
+        margin-top: 4px;
+      }
+      #control-panel .panel-actions button {
+        flex: 1;
+        padding: 5px 8px;
+        border-radius: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.08);
+        color: inherit;
+        font: inherit;
+        font-size: 11px;
+        cursor: pointer;
+      }
+      #control-panel .panel-actions button:hover {
+        background: rgba(255, 255, 255, 0.14);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="status">boot…</div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

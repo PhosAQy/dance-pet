@@ -1,0 +1,19 @@
+node_modules
+dist
+out
+.DS_Store
+*.log
+.env
+.env.*
+release
+dist-electron
+src/main/media/mediaremote/MediaRemoteAdapter.framework
+src/main/media/mediaremote/MediaRemoteAdapterTestClient
+*.local
+.vscode/*
+!.vscode/extensions.json
+resources/models/*.vrm
+!resources/models/.gitkeep
+# Mixamo 源文件可 npm run dances:download 重新拉取；保留 retargeted/
+resources/clips/source/
+*.tsbuildinfo

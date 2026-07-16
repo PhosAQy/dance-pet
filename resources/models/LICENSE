@@ -1,0 +1,14 @@
+# 默认 VRM 模型许可
+
+## default.vrm
+
+| 字段 | 内容 |
+|------|------|
+| 原始文件 | `VRM1_Constraint_Twist_Sample.vrm` |
+| 来源 | [VRM Consortium / vrm-specification](https://github.com/vrm-c/vrm-specification/tree/master/samples/VRM1_Constraint_Twist_Sample) |
+| 版权 | (c) 2022 pixiv Inc. |
+| 许可 | [VRM Public License 1.0](https://vrm.dev/licenses/1.0/) |
+
+本文件为 VRM 官方规范示例模型，允许在遵守 VRM Public License 1.0 的前提下再分发与在应用内使用。
+
+下载脚本：`npm run fetch:vrm`（见 `scripts/fetch-default-vrm.mjs`）。

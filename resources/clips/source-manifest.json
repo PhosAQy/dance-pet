@@ -1,0 +1,259 @@
+{
+  "generatedAt": "2026-07-16T06:46:32.181Z",
+  "referenceVrm": "resources/models/reference.vrm",
+  "fbxCount": 42,
+  "entries": [
+    {
+      "clipId": "idle_breathe_01",
+      "fbx": "source/fbx/idle_breathe_01__Walking-idle.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "idle_shift_02",
+      "fbx": "source/fbx/idle_shift_02__LookOverShoulder.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "idle_look_03",
+      "fbx": "source/fbx/idle_look_03__StandingGreeting.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_sway_01",
+      "fbx": "source/fbx/groove_sway_01__Swinging.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_step_02",
+      "fbx": "source/fbx/groove_step_02__StrutWalking.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_wave_03",
+      "fbx": "source/fbx/groove_wave_03__StrongGesture.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_bounce_04",
+      "fbx": "source/fbx/groove_bounce_04__Cheering.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_slide_05",
+      "fbx": "source/fbx/groove_slide_05__Strafe.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_twist_06",
+      "fbx": "source/fbx/groove_twist_06__Taunt.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_snap_07",
+      "fbx": "source/fbx/groove_snap_07__Salute.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_roll_08",
+      "fbx": "source/fbx/groove_roll_08__Walking.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_tap_09",
+      "fbx": "source/fbx/groove_tap_09__Running.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_flow_10",
+      "fbx": "source/fbx/groove_flow_10__Sadness.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_circle_11",
+      "fbx": "source/fbx/groove_circle_11__Taunt2.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_pulse_12",
+      "fbx": "source/fbx/groove_pulse_12__Taunt3.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_shuffle_13",
+      "fbx": "source/fbx/groove_shuffle_13__BootyHipHopDance.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_rock_14",
+      "fbx": "source/fbx/groove_rock_14__Threatening.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_dip_15",
+      "fbx": "source/fbx/groove_dip_15__Shoved.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_jump_01",
+      "fbx": "source/fbx/hype_jump_01__JumpPushUp.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_pump_02",
+      "fbx": "source/fbx/hype_pump_02__AirSquat.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_spin_03",
+      "fbx": "source/fbx/hype_spin_03__HurricaneKick.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_kick_04",
+      "fbx": "source/fbx/hype_kick_04__MmaKick.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_flare_05",
+      "fbx": "source/fbx/hype_flare_05__Backflip.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_wave2_06",
+      "fbx": "source/fbx/hype_wave2_06__Angry.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_clap_07",
+      "fbx": "source/fbx/hype_clap_07__Boxing.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_stomp_08",
+      "fbx": "source/fbx/hype_stomp_08__ZombieKicking.fbx",
+      "source": "brunoimbrizi/tutorial-threejs-mixamo",
+      "license": "Mixamo via MIT tutorial repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_shake_09",
+      "fbx": "source/fbx/hype_shake_09__Crawling.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_burst_10",
+      "fbx": "source/fbx/hype_burst_10__Samba Dancing.fbx",
+      "source": "mrdoob/three.js examples",
+      "license": "Mixamo via three.js examples; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_rush_11",
+      "fbx": "source/fbx/hype_rush_11__Slow Run.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_blast_12",
+      "fbx": "source/fbx/hype_blast_12__DoubleLegTakedown-Attacker.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_nod_01",
+      "fbx": "source/fbx/accent_nod_01__KneelingPointing-accent.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_hit_02",
+      "fbx": "source/fbx/accent_hit_02__Punching.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_pop_03",
+      "fbx": "source/fbx/accent_pop_03__DodgingRight.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_drop_04",
+      "fbx": "source/fbx/accent_drop_04__FallArmsOpen.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_snap_05",
+      "fbx": "source/fbx/accent_snap_05__KneelingPointing.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_kick_06",
+      "fbx": "source/fbx/accent_kick_06__Punching-saori.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_punch_07",
+      "fbx": "source/fbx/accent_punch_07__PullPlant.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_dip_08",
+      "fbx": "source/fbx/accent_dip_08__Plank.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_blend_01",
+      "fbx": "source/fbx/transition_blend_01__SittingIdle.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_turn_02",
+      "fbx": "source/fbx/transition_turn_02__GolfPre-Putt.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_reset_03",
+      "fbx": "source/fbx/transition_reset_03__mixamo.fbx",
+      "source": "mrdoob/three.js examples",
+      "license": "Mixamo via three.js examples; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_bridge_04",
+      "fbx": "source/fbx/transition_bridge_04__assets.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    }
+  ]
+}

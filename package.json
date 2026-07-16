@@ -1,0 +1,46 @@
+{
+  "name": "dance-pet",
+  "version": "0.1.0",
+  "description": "Desktop pet with VRM character and music-follow choreography",
+  "main": "./out/main/index.js",
+  "author": "moyu",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview",
+    "typecheck:node": "tsc --noEmit -p tsconfig.node.json",
+    "typecheck:web": "tsc --noEmit -p tsconfig.web.json",
+    "typecheck": "npm run typecheck:node && npm run typecheck:web",
+    "clips:download": "node scripts/download-mixamo-samples.mjs",
+    "clips:retarget": "node scripts/retarget-mixamo.mjs",
+    "clips:build": "npm run clips:download && npm run clips:retarget",
+    "dances:download": "node scripts/download-full-dances.mjs",
+    "dances:retarget": "node scripts/retarget-full-dances.mjs",
+    "dances:build": "npm run dances:download && npm run dances:retarget",
+    "test": "tsx --test tests/**/*.test.ts",
+    "pack": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder",
+    "dist:mac": "npm run build && CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --mac dmg",
+    "dist:unsigned": "CSC_IDENTITY_AUTO_DISCOVERY=false npm run dist",
+    "fetch:vrm": "node scripts/fetch-default-vrm.mjs"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "^3.4.2",
+    "electron-updater": "^6.8.9",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/three": "^0.172.0",
+    "electron": "^39.2.7",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^3.0.0",
+    "tsx": "^4.23.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,2 @@
+# VRM 模型体积较大，建议用 Git LFS 跟踪（克隆前执行 git lfs install）
+*.vrm filter=lfs diff=lfs merge=lfs -text

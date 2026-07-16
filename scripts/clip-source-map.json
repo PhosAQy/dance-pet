@@ -1,0 +1,303 @@
+{
+  "referenceVrm": {
+    "url": "https://raw.githubusercontent.com/pixiv/three-vrm/dev/packages/three-vrm/examples/models/VRM1_Constraint_Twist_Sample.vrm",
+    "local": "resources/models/reference.vrm",
+    "license": "pixiv/three-vrm example model (MIT)"
+  },
+  "sources": [
+    {
+      "clipId": "idle_breathe_01",
+      "file": "Walking-idle.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Walking.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "idle_shift_02",
+      "file": "LookOverShoulder.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/LookOverShoulder.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "idle_look_03",
+      "file": "StandingGreeting.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/StandingGreeting.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_sway_01",
+      "file": "Swinging.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Swinging.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_step_02",
+      "file": "StrutWalking.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/StrutWalking.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_wave_03",
+      "file": "StrongGesture.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/StrongGesture.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_bounce_04",
+      "file": "Cheering.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Cheering.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_slide_05",
+      "file": "Strafe.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Strafe.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_twist_06",
+      "file": "Taunt.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Taunt.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_snap_07",
+      "file": "Salute.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Salute.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_roll_08",
+      "file": "Walking.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Walking.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_tap_09",
+      "file": "Running.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Running.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_flow_10",
+      "file": "Sadness.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Sadness.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_circle_11",
+      "file": "Taunt2.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Taunt2.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_pulse_12",
+      "file": "Taunt3.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Taunt3.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_shuffle_13",
+      "file": "BootyHipHopDance.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/BootyHipHopDance.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_rock_14",
+      "file": "Threatening.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Threatening.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "groove_dip_15",
+      "file": "Shoved.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Shoved.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_jump_01",
+      "file": "JumpPushUp.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/JumpPushUp.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_pump_02",
+      "file": "AirSquat.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/AirSquat.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_spin_03",
+      "file": "HurricaneKick.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/HurricaneKick.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_kick_04",
+      "file": "MmaKick.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/MmaKick.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_flare_05",
+      "file": "Backflip.fbx",
+      "url": "https://raw.githubusercontent.com/saori-eth/vrm-animation-example/main/assets/Backflip.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_wave2_06",
+      "file": "Angry.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Angry.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_clap_07",
+      "file": "Boxing.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Boxing.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_stomp_08",
+      "file": "ZombieKicking.fbx",
+      "url": "https://raw.githubusercontent.com/brunoimbrizi/tutorial-threejs-mixamo/master/models/ZombieKicking.fbx",
+      "source": "brunoimbrizi/tutorial-threejs-mixamo",
+      "license": "Mixamo via MIT tutorial repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_shake_09",
+      "file": "Crawling.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Crawling.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_burst_10",
+      "file": "Samba Dancing.fbx",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/fbx/Samba%20Dancing.fbx",
+      "source": "mrdoob/three.js examples",
+      "license": "Mixamo via three.js examples; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_rush_11",
+      "file": "Slow Run.fbx",
+      "url": "https://raw.githubusercontent.com/saori-eth/vrm-animation-example/main/assets/Slow%20Run.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "hype_blast_12",
+      "file": "DoubleLegTakedown-Attacker.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/DoubleLegTakedown-Attacker.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_nod_01",
+      "file": "KneelingPointing-accent.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/KneelingPointing.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_hit_02",
+      "file": "Punching.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Punching.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_pop_03",
+      "file": "DodgingRight.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/DodgingRight.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_drop_04",
+      "file": "FallArmsOpen.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/FallArmsOpen.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_snap_05",
+      "file": "KneelingPointing.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/KneelingPointing.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_kick_06",
+      "file": "Punching-saori.fbx",
+      "url": "https://raw.githubusercontent.com/saori-eth/vrm-animation-example/main/assets/Punching.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_punch_07",
+      "file": "PullPlant.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/PullPlant.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "accent_dip_08",
+      "file": "Plank.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/Plank.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_blend_01",
+      "file": "SittingIdle.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/SittingIdle.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_turn_02",
+      "file": "GolfPre-Putt.fbx",
+      "url": "https://raw.githubusercontent.com/nirholas/three.ws/main/character-studio/public/lora-assets/animations/GolfPre-Putt.fbx",
+      "source": "nirholas/three.ws",
+      "license": "Mixamo via open-source demo; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_reset_03",
+      "file": "mixamo.fbx",
+      "url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/fbx/mixamo.fbx",
+      "source": "mrdoob/three.js examples",
+      "license": "Mixamo via three.js examples; Adobe Mixamo terms"
+    },
+    {
+      "clipId": "transition_bridge_04",
+      "file": "assets.fbx",
+      "url": "https://raw.githubusercontent.com/saori-eth/vrm-animation-example/main/assets/assets.fbx",
+      "source": "saori-eth/vrm-animation-example",
+      "license": "Mixamo via MIT example repo; Adobe Mixamo terms"
+    }
+  ]
+}

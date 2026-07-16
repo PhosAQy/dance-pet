@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'"
+    />
+    <title>DancePet 设置</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+        line-height: 1.5;
+      }
+      body {
+        margin: 0;
+        padding: 20px 22px 28px;
+        background: #f5f5f7;
+        color: #1d1d1f;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #1c1c1e;
+          color: #f5f5f7;
+        }
+        .card {
+          background: #2c2c2e;
+          border-color: #3a3a3c;
+        }
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 4px;
+      }
+      .sub {
+        color: #86868b;
+        font-size: 13px;
+        margin-bottom: 18px;
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #d2d2d7;
+        border-radius: 12px;
+        padding: 14px 16px;
+        margin-bottom: 12px;
+      }
+      .card h2 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      .card p {
+        margin: 0 0 8px;
+        font-size: 13px;
+        color: #515154;
+      }
+      @media (prefers-color-scheme: dark) {
+        .card p {
+          color: #aeaeb2;
+        }
+      }
+      label.row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 13px;
+        margin-top: 8px;
+        cursor: pointer;
+      }
+      ul {
+        margin: 6px 0 0;
+        padding-left: 18px;
+        font-size: 13px;
+        color: #515154;
+      }
+      @media (prefers-color-scheme: dark) {
+        ul {
+          color: #aeaeb2;
+        }
+      }
+      .actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 16px;
+      }
+      button {
+        font: inherit;
+        font-size: 13px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        border: 1px solid #d2d2d7;
+        background: #fff;
+        cursor: pointer;
+      }
+      button.primary {
+        background: #0071e3;
+        border-color: #0071e3;
+        color: #fff;
+      }
+      #status {
+        font-size: 12px;
+        color: #86868b;
+        margin-top: 10px;
+        min-height: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>隐私与设置</h1>
+    <p class="sub">DancePet 桌宠跟拍</p>
+
+    <section class="card">
+      <h2>隐私</h2>
+      <p>
+        <strong>音频仅在本地实时分析</strong>，用于节拍与能量跟拍。不会录音、不会落盘、不会上传到任何服务器。
+      </p>
+      <p>macOS 在强跟拍模式下可能显示系统「屏幕录制/音频采集」指示器，仅在媒体播放期间启用。</p>
+    </section>
+
+    <section class="card">
+      <h2>跟拍模式</h2>
+      <ul>
+        <li><strong>强跟拍</strong>：Now Playing 门控 + 系统环回，按真实节拍编舞（推荐）。</li>
+        <li><strong>弱跟拍</strong>：仅根据播放状态合成节拍，不采集环回。</li>
+        <li><strong>演示</strong>：假时钟自动换舞，无需播放音乐。</li>
+      </ul>
+      <p>播客等低音乐性内容会自动降级为轻微摇摆，不进入高强度舞蹈。</p>
+    </section>
+
+    <section class="card">
+      <h2>行为</h2>
+      <label class="row">
+        <input type="checkbox" id="hideOnFullscreen" />
+        前台全屏应用时自动隐藏桌宠
+      </label>
+      <label class="row">
+        <input type="checkbox" id="autoLaunch" />
+        开机自启（静默）
+      </label>
+      <label class="row">
+        <input type="checkbox" id="autoUpdate" />
+        启动时检查更新（需配置发布服务器）
+      </label>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="primary" id="save">保存</button>
+      <button type="button" id="checkUpdate">检查更新</button>
+    </div>
+    <div id="status"></div>
+
+    <script type="module" src="./src/settings/main.ts"></script>
+  </body>
+</html>
